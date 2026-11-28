@@ -1,3 +1,10 @@
+## [1.7.76](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.75...v1.7.76) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @fastify/under-pressure to v9.2.2 ([#168](https://github.com/marcoturi/todo-app-bmad/issues/168)) ([690dbca](https://github.com/marcoturi/todo-app-bmad/commit/690dbca2229b7ba3815073153e9773149e1dfbd3))
+
 ## [1.7.75](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.74...v1.7.75) (2026-11-28)
 
 
