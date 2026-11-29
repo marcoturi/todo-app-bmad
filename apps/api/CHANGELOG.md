@@ -1,3 +1,10 @@
+## [1.7.78](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.77...v1.7.78) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @sentry/react to v10.78.0 ([#170](https://github.com/marcoturi/todo-app-bmad/issues/170)) ([03744c5](https://github.com/marcoturi/todo-app-bmad/commit/03744c57d0cf09ca867438ab86434be4a7f279b8))
+
 ## [1.7.77](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.76...v1.7.77) (2026-11-29)
 
 
