@@ -1,3 +1,10 @@
+## [1.7.79](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.78...v1.7.79) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency tailwind-merge to v3.7.1 ([#171](https://github.com/marcoturi/todo-app-bmad/issues/171)) ([acb76ea](https://github.com/marcoturi/todo-app-bmad/commit/acb76eae39267af03df9c58f3f07dc07096e3c93))
+
 ## [1.7.78](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.77...v1.7.78) (2026-11-29)
 
 
