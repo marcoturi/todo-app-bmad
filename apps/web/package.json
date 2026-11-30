@@ -35,7 +35,7 @@
     "@radix-ui/react-select": "2.4.1",
     "@radix-ui/react-slot": "1.5.0",
     "@radix-ui/themes": "3.3.0",
-    "@reduxjs/toolkit": "2.15.0",
+    "@reduxjs/toolkit": "2.16.0",
     "@sentry/react": "10.78.0",
     "@todo-app/shared": "workspace:*",
     "class-variance-authority": "0.7.1",
