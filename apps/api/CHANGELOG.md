@@ -1,3 +1,10 @@
+## [1.7.82](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.81...v1.7.82) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update react monorepo ([#174](https://github.com/marcoturi/todo-app-bmad/issues/174)) ([0463670](https://github.com/marcoturi/todo-app-bmad/commit/0463670066898782a294ea3d4e3547b5cdd707a9))
+
 ## [1.7.81](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.80...v1.7.81) (2026-11-29)
 
 
