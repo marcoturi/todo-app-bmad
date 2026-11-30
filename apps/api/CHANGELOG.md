@@ -1,3 +1,10 @@
+## [1.7.83](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.82...v1.7.83) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @reduxjs/toolkit to v2.16.0 ([#176](https://github.com/marcoturi/todo-app-bmad/issues/176)) ([424231a](https://github.com/marcoturi/todo-app-bmad/commit/424231af48c1794c621eb3d5ab993e100cc51143))
+
 ## [1.7.82](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.81...v1.7.82) (2026-11-30)
 
 

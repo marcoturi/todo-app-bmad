@@ -1,6 +1,6 @@
 {
   "name": "@todo-app/api",
-  "version": "1.7.82",
+  "version": "1.7.83",
   "description": "Todo App API - Fastify REST backend following Clean Architecture principles.",
   "author": "Marco Turi <marco.turi@hotmail.it>",
   "license": "MIT",
