@@ -1,3 +1,10 @@
+## [1.7.84](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.83...v1.7.84) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency postgres to v3.4.10 ([#177](https://github.com/marcoturi/todo-app-bmad/issues/177)) ([fb8015c](https://github.com/marcoturi/todo-app-bmad/commit/fb8015ce59c1d36fd778ce396a7ad0bdd7ad84a3))
+
 ## [1.7.83](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.82...v1.7.83) (2026-11-30)
 
 
