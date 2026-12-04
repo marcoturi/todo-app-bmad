@@ -1,3 +1,10 @@
+## [1.7.86](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.85...v1.7.86) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update opentelemetry-js monorepo to v0.302.0 ([#182](https://github.com/marcoturi/todo-app-bmad/issues/182)) ([3a6d24d](https://github.com/marcoturi/todo-app-bmad/commit/3a6d24d73862b01e520ce7ff104b03e3112bfdaa))
+
 ## [1.7.85](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.84...v1.7.85) (2026-12-03)
 
 
