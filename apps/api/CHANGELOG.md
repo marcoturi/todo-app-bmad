@@ -1,3 +1,10 @@
+## [1.7.88](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.87...v1.7.88) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency typebox to v1.4.8 ([#184](https://github.com/marcoturi/todo-app-bmad/issues/184)) ([00b082d](https://github.com/marcoturi/todo-app-bmad/commit/00b082d75226bb22efd9ad772fdd557ae508a95e))
+
 ## [1.7.87](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.86...v1.7.87) (2026-12-05)
 
 
