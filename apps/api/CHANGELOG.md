@@ -1,3 +1,10 @@
+## [1.7.87](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.86...v1.7.87) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @fastify/helmet to v13.2.1 ([#183](https://github.com/marcoturi/todo-app-bmad/issues/183)) ([c3a87e8](https://github.com/marcoturi/todo-app-bmad/commit/c3a87e8f2502274f8f38c5a6a1e3882215d06938))
+
 ## [1.7.86](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.85...v1.7.86) (2026-12-04)
 
 
