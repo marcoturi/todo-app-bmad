@@ -1,3 +1,10 @@
+## [1.7.89](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.88...v1.7.89) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update radix-ui-primitives monorepo ([#185](https://github.com/marcoturi/todo-app-bmad/issues/185)) ([7c52a21](https://github.com/marcoturi/todo-app-bmad/commit/7c52a21a54389f6eaab76c2ec3b9e09112d38add))
+
 ## [1.7.88](https://github.com/marcoturi/todo-app-bmad/compare/v1.7.87...v1.7.88) (2026-12-05)
 
 
