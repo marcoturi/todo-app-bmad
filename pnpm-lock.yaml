@@ -22,13 +22,13 @@ importers:
         version: 12.9.0
       '@cucumber/html-formatter':
         specifier: 23.1.0
-        version: 23.1.0(@cucumber/messages@32.3.1)
+        version: 23.1.0(@cucumber/messages@35.0.0)
       '@cucumber/messages':
-        specifier: 32.3.1
-        version: 32.3.1
+        specifier: 35.0.0
+        version: 35.0.0
       '@cucumber/pretty-formatter':
         specifier: 3.3.1
-        version: 3.3.1(@cucumber/messages@32.3.1)
+        version: 3.3.1(@cucumber/messages@35.0.0)
       '@moonrepo/cli':
         specifier: 1.41.7
         version: 1.41.7
@@ -564,6 +564,9 @@ packages:
 
   '@cucumber/messages@32.3.1':
     resolution: {integrity: sha512-yNQq1KoXRYaEKrWMFmpUQX7TdeQuU9jeGgJAZ3dArTsC/T4NpJ6DnqaJIIgwPnz/wtQIQTNX7/h0rOuF5xY4qQ==}
+
+  '@cucumber/messages@35.0.0':
+    resolution: {integrity: sha512-lubB5srgXxXwz9uVIJXdk4dm+CdKj7qfrGNHqFvlBtt4wrUb9413KBOJUpdUWTasJmQe9pYAa2rYNIl3yfW4Ag==}
 
   '@cucumber/pretty-formatter@1.0.1':
     resolution: {integrity: sha512-A1lU4VVP0aUWdOTmpdzvXOyEYuPtBDI0xYwYJnmoMDplzxMdhcHk86lyyvYDoMoPzzq6OkOE3isuosvUU4X7IQ==}
@@ -3639,6 +3642,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@4.0.1:
     resolution: {integrity: sha512-wHTUcDUoZ1H5/0iVqEudYW4/kAlN5cZ3j/bXn0Dpbizl9iaUVeWSHqiOjsgk6OW2bkLclbBjzewBz6weQ1zA2Q==}
@@ -5848,7 +5852,7 @@ snapshots:
       '@cucumber/gherkin-utils': 11.0.0
       '@cucumber/html-formatter': 23.1.0(@cucumber/messages@32.3.1)
       '@cucumber/junit-xml-formatter': 0.13.3(@cucumber/messages@32.3.1)
-      '@cucumber/message-streams': 4.1.1(@cucumber/messages@32.3.1)
+      '@cucumber/message-streams': 4.1.1(@cucumber/messages@35.0.0)
       '@cucumber/messages': 32.3.1
       '@cucumber/pretty-formatter': 1.0.1(@cucumber/cucumber@12.9.0)(@cucumber/messages@32.3.1)
       '@cucumber/tag-expressions': 9.1.0
@@ -5884,7 +5888,7 @@ snapshots:
   '@cucumber/gherkin-streams@6.0.0(@cucumber/gherkin@38.0.0)(@cucumber/message-streams@4.1.1(@cucumber/messages@32.3.1))(@cucumber/messages@32.3.1)':
     dependencies:
       '@cucumber/gherkin': 38.0.0
-      '@cucumber/message-streams': 4.1.1(@cucumber/messages@32.3.1)
+      '@cucumber/message-streams': 4.1.1(@cucumber/messages@35.0.0)
       '@cucumber/messages': 32.3.1
       commander: 14.0.0
       source-map-support: 0.5.21
@@ -5905,6 +5909,10 @@ snapshots:
     dependencies:
       '@cucumber/messages': 32.3.1
 
+  '@cucumber/html-formatter@23.1.0(@cucumber/messages@35.0.0)':
+    dependencies:
+      '@cucumber/messages': 35.0.0
+
   '@cucumber/junit-xml-formatter@0.13.3(@cucumber/messages@32.3.1)':
     dependencies:
       '@cucumber/messages': 32.3.1
@@ -5913,15 +5921,17 @@ snapshots:
       luxon: 3.7.2
       xmlbuilder: 15.1.1
 
-  '@cucumber/message-streams@4.1.1(@cucumber/messages@32.3.1)':
+  '@cucumber/message-streams@4.1.1(@cucumber/messages@35.0.0)':
     dependencies:
-      '@cucumber/messages': 32.3.1
+      '@cucumber/messages': 35.0.0
       mime: 3.0.0
 
   '@cucumber/messages@32.3.1':
     dependencies:
       class-transformer: 0.5.1
       reflect-metadata: 0.2.2
+
+  '@cucumber/messages@35.0.0': {}
 
   '@cucumber/pretty-formatter@1.0.1(@cucumber/cucumber@12.9.0)(@cucumber/messages@32.3.1)':
     dependencies:
@@ -5932,15 +5942,21 @@ snapshots:
       figures: 3.2.0
       ts-dedent: 2.2.0
 
-  '@cucumber/pretty-formatter@3.3.1(@cucumber/messages@32.3.1)':
+  '@cucumber/pretty-formatter@3.3.1(@cucumber/messages@35.0.0)':
     dependencies:
-      '@cucumber/messages': 32.3.1
-      '@cucumber/query': 15.0.1(@cucumber/messages@32.3.1)
+      '@cucumber/messages': 35.0.0
+      '@cucumber/query': 15.0.1(@cucumber/messages@35.0.0)
       luxon: 3.7.2
 
   '@cucumber/query@15.0.1(@cucumber/messages@32.3.1)':
     dependencies:
       '@cucumber/messages': 32.3.1
+      '@teppeis/multimaps': 3.0.0
+      lodash.sortby: 4.7.0
+
+  '@cucumber/query@15.0.1(@cucumber/messages@35.0.0)':
+    dependencies:
+      '@cucumber/messages': 35.0.0
       '@teppeis/multimaps': 3.0.0
       lodash.sortby: 4.7.0
 
